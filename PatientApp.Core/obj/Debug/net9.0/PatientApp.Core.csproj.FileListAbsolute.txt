@@ -1,0 +1,12 @@
+D:\UdemyProject\PatientApp\PatientApp.Core\bin\Debug\net9.0\PatientApp.Core.deps.json
+D:\UdemyProject\PatientApp\PatientApp.Core\bin\Debug\net9.0\PatientApp.Core.dll
+D:\UdemyProject\PatientApp\PatientApp.Core\bin\Debug\net9.0\PatientApp.Core.pdb
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.AssemblyInfoInputs.cache
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.AssemblyInfo.cs
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.csproj.CoreCompileInputs.cache
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.sourcelink.json
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.dll
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\refint\PatientApp.Core.dll
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\PatientApp.Core.pdb
+D:\UdemyProject\PatientApp\PatientApp.Core\obj\Debug\net9.0\ref\PatientApp.Core.dll

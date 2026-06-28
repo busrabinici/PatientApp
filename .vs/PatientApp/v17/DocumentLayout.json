@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UdemyProject\\PatientApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E961C3E-35A6-4426-A1A3-B048A39AA7CF}|PatientApp.API\\PatientApp.API.csproj|d:\\udemyproject\\patientapp\\patientapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E961C3E-35A6-4426-A1A3-B048A39AA7CF}|PatientApp.API\\PatientApp.API.csproj|solutionrelative:patientapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E961C3E-35A6-4426-A1A3-B048A39AA7CF}|PatientApp.API\\PatientApp.API.csproj|d:\\udemyproject\\patientapp\\patientapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E961C3E-35A6-4426-A1A3-B048A39AA7CF}|PatientApp.API\\PatientApp.API.csproj|solutionrelative:patientapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\UdemyProject\\PatientApp\\PatientApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "PatientApp.API\\appsettings.json",
+              "ToolTip": "D:\\UdemyProject\\PatientApp\\PatientApp.API\\appsettings.json",
+              "RelativeToolTip": "PatientApp.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-28T10:57:13.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\UdemyProject\\PatientApp\\PatientApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "PatientApp.API\\Program.cs",
+              "ToolTip": "D:\\UdemyProject\\PatientApp\\PatientApp.API\\Program.cs",
+              "RelativeToolTip": "PatientApp.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T10:56:48.971Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
